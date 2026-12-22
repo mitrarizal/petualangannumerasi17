@@ -6,7 +6,7 @@
     <uses-permission android:name="android.permission.INTERNET" />
     <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
 
-    <!-- Izin ID Iklan (sesuai pernyataan ID Iklan di Play Console) -->
+    <!-- Izin ID Iklan (wajib untuk Android 13+ / API 33 sesuai setelan Play Console) -->
     <uses-permission android:name="com.google.android.gms.permission.AD_ID" />
 
     <application
