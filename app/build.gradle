@@ -11,8 +11,8 @@ android {
         applicationId "com.petualangannumerasi.app"
         minSdk 24
         targetSdk 36
-        versionCode 6 // Naikkan angka ini (mis. 2, 3) jika sudah pernah mengunggah AAB sebelumnya
-        versionName "1.0.5"
+        versionCode 7 // Naikkan angka ini (mis. 2, 3) jika sudah pernah mengunggah AAB sebelumnya
+        versionName "1.0.6"
     }
 
     signingConfigs {
